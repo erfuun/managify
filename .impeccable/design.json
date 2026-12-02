@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T21:18:05Z",
+  "title": "Design System: Managify",
+  "extensions": {
+    "colorMeta": {
+      "vermilion": {
+        "role": "primary",
+        "displayName": "Signal Vermilion",
+        "canonical": "oklch(55.5% 0.1852 32.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.1022 32.9)",
+          "oklch(26.0% 0.1416 32.9)",
+          "oklch(38.0% 0.1702 32.9)",
+          "oklch(50.0% 0.1839 32.9)",
+          "oklch(62.0% 0.1827 32.9)",
+          "oklch(74.0% 0.1665 32.9)",
+          "oklch(86.0% 0.1354 32.9)",
+          "oklch(95.0% 0.1022 32.9)"
+        ]
+      },
+      "vermilion-hover": {
+        "role": "primary",
+        "displayName": "Signal Vermilion Deep",
+        "canonical": "oklch(49.7% 0.1675 32.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0924 32.9)",
+          "oklch(26.0% 0.128 32.9)",
+          "oklch(38.0% 0.1539 32.9)",
+          "oklch(50.0% 0.1663 32.9)",
+          "oklch(62.0% 0.1652 32.9)",
+          "oklch(74.0% 0.1505 32.9)",
+          "oklch(86.0% 0.1224 32.9)",
+          "oklch(95.0% 0.0924 32.9)"
+        ]
+      },
+      "vermilion-ink": {
+        "role": "primary",
+        "displayName": "Vermilion Ink",
+        "canonical": "oklch(100.0% 0.0 0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0 0)",
+          "oklch(26.0% 0.0 0)",
+          "oklch(38.0% 0.0 0)",
+          "oklch(50.0% 0.0 0)",
+          "oklch(62.0% 0.0 0)",
+          "oklch(74.0% 0.0 0)",
+          "oklch(86.0% 0.0 0)",
+          "oklch(95.0% 0.0 0)"
+        ]
+      },
+      "signal-up": {
+        "role": "secondary",
+        "displayName": "Signal Up",
+        "canonical": "oklch(70.4% 0.1591 145.4)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0878 145.4)",
+          "oklch(26.0% 0.1216 145.4)",
+          "oklch(38.0% 0.1462 145.4)",
+          "oklch(50.0% 0.158 145.4)",
+          "oklch(62.0% 0.1569 145.4)",
+          "oklch(74.0% 0.143 145.4)",
+          "oklch(86.0% 0.1163 145.4)",
+          "oklch(95.0% 0.0878 145.4)"
+        ]
+      },
+      "signal-down": {
+        "role": "secondary",
+        "displayName": "Signal Down",
+        "canonical": "oklch(67.4% 0.1454 27.2)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0802 27.2)",
+          "oklch(26.0% 0.1111 27.2)",
+          "oklch(38.0% 0.1336 27.2)",
+          "oklch(50.0% 0.1444 27.2)",
+          "oklch(62.0% 0.1434 27.2)",
+          "oklch(74.0% 0.1307 27.2)",
+          "oklch(86.0% 0.1063 27.2)",
+          "oklch(95.0% 0.0802 27.2)"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone Paper",
+        "canonical": "oklch(95.9% 0.0098 87.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0054 87.5)",
+          "oklch(26.0% 0.0075 87.5)",
+          "oklch(38.0% 0.009 87.5)",
+          "oklch(50.0% 0.0098 87.5)",
+          "oklch(62.0% 0.0097 87.5)",
+          "oklch(74.0% 0.0088 87.5)",
+          "oklch(86.0% 0.0072 87.5)",
+          "oklch(95.0% 0.0054 87.5)"
+        ]
+      },
+      "bone-soft": {
+        "role": "neutral",
+        "displayName": "Bone Soft",
+        "canonical": "oklch(91.9% 0.0169 88.0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0094 88.0)",
+          "oklch(26.0% 0.013 88.0)",
+          "oklch(38.0% 0.0156 88.0)",
+          "oklch(50.0% 0.0168 88.0)",
+          "oklch(62.0% 0.0167 88.0)",
+          "oklch(74.0% 0.0152 88.0)",
+          "oklch(86.0% 0.0124 88.0)",
+          "oklch(95.0% 0.0094 88.0)"
+        ]
+      },
+      "bone-ink": {
+        "role": "neutral",
+        "displayName": "Bone Ink",
+        "canonical": "oklch(95.5% 0.0067 97.4)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0037 97.4)",
+          "oklch(26.0% 0.0051 97.4)",
+          "oklch(38.0% 0.0062 97.4)",
+          "oklch(50.0% 0.0067 97.4)",
+          "oklch(62.0% 0.0066 97.4)",
+          "oklch(74.0% 0.0061 97.4)",
+          "oklch(86.0% 0.0049 97.4)",
+          "oklch(95.0% 0.0037 97.4)"
+        ]
+      },
+      "bone-prose": {
+        "role": "neutral",
+        "displayName": "Bone Prose",
+        "canonical": "oklch(87.3% 0.0098 93.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0054 93.6)",
+          "oklch(26.0% 0.0075 93.6)",
+          "oklch(38.0% 0.009 93.6)",
+          "oklch(50.0% 0.0097 93.6)",
+          "oklch(62.0% 0.0096 93.6)",
+          "oklch(74.0% 0.0088 93.6)",
+          "oklch(86.0% 0.0071 93.6)",
+          "oklch(95.0% 0.0054 93.6)"
+        ]
+      },
+      "bone-muted": {
+        "role": "neutral",
+        "displayName": "Bone Muted",
+        "canonical": "oklch(72.1% 0.01 100.0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0055 100.0)",
+          "oklch(26.0% 0.0077 100.0)",
+          "oklch(38.0% 0.0092 100.0)",
+          "oklch(50.0% 0.0099 100.0)",
+          "oklch(62.0% 0.0099 100.0)",
+          "oklch(74.0% 0.009 100.0)",
+          "oklch(86.0% 0.0073 100.0)",
+          "oklch(95.0% 0.0055 100.0)"
+        ]
+      },
+      "rule-bone-soft": {
+        "role": "neutral",
+        "displayName": "Bone Soft Rule",
+        "canonical": "oklch(81.8% 0.0191 86.2)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0105 86.2)",
+          "oklch(26.0% 0.0146 86.2)",
+          "oklch(38.0% 0.0175 86.2)",
+          "oklch(50.0% 0.019 86.2)",
+          "oklch(62.0% 0.0188 86.2)",
+          "oklch(74.0% 0.0172 86.2)",
+          "oklch(86.0% 0.014 86.2)",
+          "oklch(95.0% 0.0105 86.2)"
+        ]
+      },
+      "slate": {
+        "role": "neutral",
+        "displayName": "Deep Slate",
+        "canonical": "oklch(20.3% 0.0118 254.1)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0065 254.1)",
+          "oklch(26.0% 0.009 254.1)",
+          "oklch(38.0% 0.0108 254.1)",
+          "oklch(50.0% 0.0117 254.1)",
+          "oklch(62.0% 0.0116 254.1)",
+          "oklch(74.0% 0.0106 254.1)",
+          "oklch(86.0% 0.0086 254.1)",
+          "oklch(95.0% 0.0065 254.1)"
+        ]
+      },
+      "slate-deep": {
+        "role": "neutral",
+        "displayName": "Slate Deep",
+        "canonical": "oklch(18.1% 0.0095 255.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0053 255.6)",
+          "oklch(26.0% 0.0073 255.6)",
+          "oklch(38.0% 0.0088 255.6)",
+          "oklch(50.0% 0.0095 255.6)",
+          "oklch(62.0% 0.0094 255.6)",
+          "oklch(74.0% 0.0086 255.6)",
+          "oklch(86.0% 0.007 255.6)",
+          "oklch(95.0% 0.0053 255.6)"
+        ]
+      },
+      "slate-hover": {
+        "role": "neutral",
+        "displayName": "Slate Hover",
+        "canonical": "oklch(24.9% 0.016 252.4)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0088 252.4)",
+          "oklch(26.0% 0.0122 252.4)",
+          "oklch(38.0% 0.0147 252.4)",
+          "oklch(50.0% 0.0158 252.4)",
+          "oklch(62.0% 0.0157 252.4)",
+          "oklch(74.0% 0.0143 252.4)",
+          "oklch(86.0% 0.0117 252.4)",
+          "oklch(95.0% 0.0088 252.4)"
+        ]
+      },
+      "slate-focused": {
+        "role": "neutral",
+        "displayName": "Slate Focused",
+        "canonical": "oklch(25.4% 0.0175 255.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0097 255.7)",
+          "oklch(26.0% 0.0134 255.7)",
+          "oklch(38.0% 0.0161 255.7)",
+          "oklch(50.0% 0.0174 255.7)",
+          "oklch(62.0% 0.0173 255.7)",
+          "oklch(74.0% 0.0157 255.7)",
+          "oklch(86.0% 0.0128 255.7)",
+          "oklch(95.0% 0.0097 255.7)"
+        ]
+      },
+      "rule-slate": {
+        "role": "neutral",
+        "displayName": "Slate Rule",
+        "canonical": "oklch(32.4% 0.0084 208.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0047 208.7)",
+          "oklch(26.0% 0.0064 208.7)",
+          "oklch(38.0% 0.0078 208.7)",
+          "oklch(50.0% 0.0084 208.7)",
+          "oklch(62.0% 0.0083 208.7)",
+          "oklch(74.0% 0.0076 208.7)",
+          "oklch(86.0% 0.0062 208.7)",
+          "oklch(95.0% 0.0047 208.7)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Carbon Ink",
+        "canonical": "oklch(14.0% 0.0 0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0 0)",
+          "oklch(26.0% 0.0 0)",
+          "oklch(38.0% 0.0 0)",
+          "oklch(50.0% 0.0 0)",
+          "oklch(62.0% 0.0 0)",
+          "oklch(74.0% 0.0 0)",
+          "oklch(86.0% 0.0 0)",
+          "oklch(95.0% 0.0 0)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Carbon Muted",
+        "canonical": "oklch(37.1% 0.0104 91.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0057 91.6)",
+          "oklch(26.0% 0.0079 91.6)",
+          "oklch(38.0% 0.0095 91.6)",
+          "oklch(50.0% 0.0103 91.6)",
+          "oklch(62.0% 0.0102 91.6)",
+          "oklch(74.0% 0.0093 91.6)",
+          "oklch(86.0% 0.0076 91.6)",
+          "oklch(95.0% 0.0057 91.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline above the fold; uppercase condensed grotesk."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headers and closing install headline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Timetable columns, security features, files table headers, and jump-host panel title."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Uppercase primary and secondary CTA button labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Navigation links, explanatory prose, and reference tables."
+      },
+      "mono": {
+        "displayName": "Mono Telemetry",
+        "purpose": "Install commands, departure board cells (tabular-nums), run-pane logs, and snippets."
+      },
+      "label": {
+        "displayName": "Mono Label",
+        "purpose": "Run-pane command labels, mode tabs, sudo toggle, key caps, and log retention hints."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "button-hover",
+        "value": "140ms ease-out",
+        "purpose": "Background, border, and text polarity shift on primary and secondary action buttons."
+      },
+      {
+        "name": "row-interaction",
+        "value": "120ms ease-out",
+        "purpose": "Hover and active state transition on departure board rows and run mode tabs."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Collapses transitions and restores auto scroll behavior under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1024px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Signal Vermilion CTA for copying the go install command.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">COPY INSTALL</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; min-width: 170px; padding: 12px 24px; background: var(--vermilion, #c8381c); color: var(--vermilion-ink, #ffffff); border: 1.5px solid var(--vermilion, #c8381c); border-radius: 3px; font-family: \"Barlow Condensed\", sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase; cursor: pointer; transition: background-color 140ms ease-out, border-color 140ms ease-out; } .ds-btn-primary:hover { background: var(--vermilion-hover, #ad2e15); border-color: var(--vermilion-hover, #ad2e15); } .ds-btn-primary:focus-visible { outline: 2px solid var(--vermilion, #c8381c); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bordered bone-paper action button that inverts to deep slate on hover.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">VIEW SOURCE</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; min-width: 168px; padding: 12px 22px; background: var(--bone, #f4f1ea); color: var(--ink, #090909); border: 1.5px solid var(--slate, #13171c); border-radius: 3px; font-family: \"Barlow Condensed\", sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase; text-decoration: none; transition: background-color 140ms ease-out, color 140ms ease-out; } .ds-btn-secondary:hover { background: var(--slate, #13171c); color: var(--bone-ink, #f1f0eb); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--vermilion, #c8381c); outline-offset: 2px; }"
+    },
+    {
+      "name": "Install Command Bar",
+      "kind": "input",
+      "refersTo": "install-command",
+      "description": "Single-line monospace command strip on deep slate paired with primary action controls.",
+      "html": "<div class=\"ds-install-cmd\"><code>go install github.com/erfuun/managify/cmd/managify@latest</code></div>",
+      "css": ".ds-install-cmd { display: flex; align-items: center; min-height: 58px; padding: 13px 20px; background: var(--slate, #13171c); color: #f7f6f5; border: 1.5px solid var(--slate, #13171c); border-radius: 3px; font-family: \"JetBrains Mono\", monospace; font-size: 16px; line-height: 1.4; white-space: nowrap; overflow-x: auto; }"
+    },
+    {
+      "name": "Swiss Departure Board",
+      "kind": "card",
+      "refersTo": "departure-board",
+      "description": "Tabular multi-host telemetry board showing selection state, jump tags, live probe dots, and keystroke footer.",
+      "html": "<section class=\"ds-board\"><div class=\"ds-board-rows\"><div class=\"ds-board-row ds-is-focused\"><span class=\"ds-cell\">[x] web-01</span><span class=\"ds-cell\">root@203.0.113.14</span><span class=\"ds-cell ds-up\"><span class=\"ds-dot-up\"></span>up</span><span class=\"ds-cell\">load 0.4</span><span class=\"ds-cell\">RAM 38%</span><span class=\"ds-cell\">disk 42%</span></div><div class=\"ds-board-row\"><span class=\"ds-cell\">[ ] backup-eu</span><span class=\"ds-cell\">backup@192.0.2.44</span><span class=\"ds-cell ds-down\"><span class=\"ds-dot-down\"></span>down (auth needed)</span></div></div><div class=\"ds-board-footer\"><span>space select</span><span class=\"ds-sep\">·</span><span>enter shell</span><span class=\"ds-sep\">·</span><span class=\"ds-key-active\">r run</span></div></section>",
+      "css": ".ds-board { background: var(--slate, #13171c); color: var(--bone-ink, #f1f0eb); border: 1px solid var(--slate, #13171c); border-radius: 4px; overflow: hidden; font-family: \"JetBrains Mono\", monospace; font-variant-numeric: tabular-nums; } .ds-board-rows { padding: 16px 12px 0; } .ds-board-row { display: grid; grid-template-columns: 1.1fr 1.8fr auto auto auto auto; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--rule-slate, #2f3536); cursor: pointer; transition: background-color 120ms ease-out; } .ds-board-row:first-child { border-top: 1px solid var(--rule-slate, #2f3536); } .ds-board-row:hover { background: var(--slate-hover, #1c2229); } .ds-board-row.ds-is-focused { background: #1d232b; } .ds-cell { display: flex; align-items: center; gap: 8px; padding: 4px 12px; font-size: 16px; line-height: 1.35; border-right: 1px solid var(--rule-slate, #2f3536); white-space: nowrap; } .ds-cell:last-child { border-right: 0; } .ds-up { color: var(--signal-up, #55b95e); } .ds-down { color: var(--signal-down, #e26f64); grid-column: span 4; } .ds-dot-up { width: 11px; height: 11px; border-radius: 50%; background: var(--signal-up, #55b95e); display: inline-block; } .ds-dot-down { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--signal-down, #e26f64); display: inline-block; } .ds-board-footer { display: flex; gap: 12px; padding: 15px 22px 17px; font-size: 15px; line-height: 1.35; } .ds-sep { color: var(--bone-muted, #a6a59e); } .ds-key-active { color: var(--signal-up, #55b95e); text-decoration: underline; text-underline-offset: 4px; }"
+    },
+    {
+      "name": "Run Mode Tab",
+      "kind": "chip",
+      "refersTo": "mode-tab",
+      "description": "Compact monospace mode switcher inside the dark run-controls bar.",
+      "html": "<div class=\"ds-tab-group\"><button type=\"button\" class=\"ds-mode-tab\" aria-selected=\"true\">r Run command</button><button type=\"button\" class=\"ds-mode-tab\" aria-selected=\"false\">u Upload + post-cmd</button></div>",
+      "css": ".ds-tab-group { display: flex; gap: 8px; padding: 12px; background: var(--slate-deep, #0f1216); } .ds-mode-tab { padding: 9px 14px; background: transparent; color: var(--bone-ink, #f1f0eb); border: 1px solid var(--rule-slate, #2f3536); border-radius: 2px; font-family: \"JetBrains Mono\", monospace; font-size: 13px; line-height: 1.4; cursor: pointer; transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out; } .ds-mode-tab:hover { border-color: var(--bone-muted, #a6a59e); } .ds-mode-tab[aria-selected=\"true\"] { background: var(--vermilion, #c8381c); border-color: var(--vermilion, #c8381c); color: var(--vermilion-ink, #ffffff); } .ds-mode-tab:focus-visible { outline: 2px solid var(--vermilion, #c8381c); outline-offset: 2px; }"
+    },
+    {
+      "name": "Sudo Toggle",
+      "kind": "chip",
+      "refersTo": "mode-tab",
+      "description": "Monospace privilege toggle reflecting live sudo ON/OFF state with Signal Up border.",
+      "html": "<div class=\"ds-sudo-wrap\"><button type=\"button\" class=\"ds-sudo-toggle\" aria-pressed=\"true\">ctrl+o sudo: ON</button><button type=\"button\" class=\"ds-sudo-toggle\" aria-pressed=\"false\">ctrl+o sudo: OFF</button></div>",
+      "css": ".ds-sudo-wrap { display: flex; gap: 8px; padding: 12px; background: var(--slate-deep, #0f1216); } .ds-sudo-toggle { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; background: transparent; color: var(--bone-muted, #a6a59e); border: 1px solid var(--rule-slate, #2f3536); border-radius: 2px; font-family: \"JetBrains Mono\", monospace; font-size: 13px; line-height: 1.4; cursor: pointer; } .ds-sudo-toggle[aria-pressed=\"true\"] { color: var(--signal-up, #55b95e); border-color: var(--signal-up, #55b95e); } .ds-sudo-toggle:focus-visible { outline: 2px solid var(--vermilion, #c8381c); outline-offset: 2px; }"
+    },
+    {
+      "name": "Key Cap Badge",
+      "kind": "chip",
+      "refersTo": "key-cap",
+      "description": "Inline dark slate keybinding badge used throughout the two-column keybinding timetable.",
+      "html": "<span class=\"ds-key-wrap\"><span class=\"ds-key-cap\">space</span> <span class=\"ds-key-cap\">ctrl+o</span></span>",
+      "css": ".ds-key-wrap { display: inline-flex; gap: 6px; padding: 8px; background: var(--bone, #f4f1ea); } .ds-key-cap { display: inline-block; padding: 3px 8px; background: var(--slate, #13171c); color: var(--bone-ink, #f1f0eb); border-radius: 2px; font-family: \"JetBrains Mono\", monospace; font-size: 13px; line-height: 1.35; }"
+    },
+    {
+      "name": "Top Navigation Bar",
+      "kind": "nav",
+      "description": "Full-width bone-paper header with condensed uppercase wordmark and hairline bottom rule.",
+      "html": "<header class=\"ds-header\"><a href=\"#top\" class=\"ds-wordmark\">MANAGIFY</a><nav class=\"ds-nav\"><a href=\"#install\">Install</a><a href=\"#keys\">Keys</a><a href=\"#security\">Security</a><a href=\"#\">GitHub</a></nav></header>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 24px; background: var(--bone, #f4f1ea); border-bottom: 1.5px solid var(--rule-bone, #13171c); } .ds-wordmark { font-family: \"Barlow Condensed\", sans-serif; font-weight: 700; font-size: 32px; line-height: 1; letter-spacing: 0.015em; text-transform: uppercase; color: var(--ink, #090909); text-decoration: none; } .ds-nav { display: flex; align-items: center; gap: 24px; } .ds-nav a { font-family: \"Vazirmatn\", sans-serif; font-size: 18px; color: var(--ink, #090909); text-decoration: none; text-underline-offset: 5px; text-decoration-thickness: 1.5px; } .ds-nav a:hover { color: var(--vermilion, #c8381c); text-decoration: underline; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Swiss Departure Board",
+    "overview": "Managify's visual system translates the calm authority of a European railway timetable into an interactive terminal showcase for managing 3–15 Linux servers over SSH. Rather than mimicking glossy dark-mode SaaS dashboards or floating card grids, the page pairs a warm bone paper folio (`#f4f1ea`) with high-contrast deep signal slate telemetry boards (`#13171c`) that mirror the real Bubble Tea TUI's live status lines, multi-pane command output, and exact keybindings.\n\nEvery visual decision serves legibility and operational honesty: tabular monospace metrics align down vertical column hairlines, signal vermilion (`#c8381c`) marks only direct user actions and route arrows, and live green/red probe colors appear strictly for server health, exit codes, and `sudo` state. The shipped CSS aligns palette polarity directly with `comp-1.png` (`#f4f1ea` bone, `#13171c` slate, `#c8381c` vermilion, `#2f3536` slate rules) while retaining `4px` micro-rounded corners on structural dark frames (`site/styles.css`).",
+    "keyCharacteristics": [
+      "High-contrast polarity split between warm bone paper (`#f4f1ea`) documentation bands and deep signal slate (`#13171c` / `#0f1216`) terminal instruments",
+      "Condensed uppercase grotesk signage (`Barlow Condensed`) paired with crisp `Vazirmatn` prose and tabular `JetBrains Mono` telemetry",
+      "Zero drop shadows or blurs; structure relies entirely on `1px` and `1.5px` hairline rules and tonal surface polarity",
+      "Restraint in signal color: vermilion (`#c8381c`) for primary actions, green (`#55b95e`) and coral red (`#e26f64`) strictly for live probe and execution states",
+      "Self-hosted `.woff2` typography and pure HTML/CSS/vanilla JS with zero runtime dependencies"
+    ],
+    "rules": [
+      {
+        "name": "The Signal Discipline Rule",
+        "body": "Never use Signal Vermilion (`#c8381c`) for server health or status, and never use Signal Up (`#55b95e`) or Signal Down (`#e26f64`) for decorative brand accents; action chrome and telemetry truth never share hues.",
+        "section": "colors"
+      },
+      {
+        "name": "The Polarity Split Rule",
+        "body": "Light documentation bands live strictly on Bone Paper (`#f4f1ea`) with Carbon Ink (`#090909`), while live terminal artifacts, commands, and key caps live on Deep Slate (`#13171c` / `#0f1216`) with Bone Ink (`#f1f0eb`).",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Telemetry Rule",
+        "body": "All server rows, load/RAM/disk metrics, and command output panes use `JetBrains Mono` with `font-variant-numeric: tabular-nums` so numbers align vertically across rows without jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Condensed Signpost Rule",
+        "body": "`Barlow Condensed` at weight `700` and uppercase is reserved strictly for structural wayfinding—wordmark, section headings, sub-headers, and primary CTA buttons—never for multi-sentence prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rule-Separated Band Rule",
+        "body": "Spatial grouping is established through generous vertical breathing room (`clamp(56px, 8vh, 88px)` between sections) and `1px`/`1.5px` full-width hairlines rather than wrapping light-surface sections inside extra card boxes.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Shadow Flatness Rule",
+        "body": "Never add `box-shadow`, glow effects, or translucent glass layers to any panel, button, or terminal frame; elevation is strictly tonal and rule-bound.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the bone paper (`#f4f1ea`) and deep slate (`#13171c`) polarity split so documentation reads cleanly on light paper while TUI samples stay authentic on dark slate.",
+      "**Do** use `JetBrains Mono` with `font-variant-numeric: tabular-nums` and `1px` cell hairlines for every multi-host list or command output pane.",
+      "**Do** reserve Signal Vermilion (`#c8381c`) strictly for primary actions, active mode tabs, focus rings, and route arrows, and reserve `#55b95e` / `#e26f64` strictly for live server or command states.",
+      "**Do** separate page sections with `clamp(56px, 8vh, 88px)` spacing and `1.5px` full-width horizontal rules rather than nesting light content inside extra card borders.",
+      "**Do** honor `prefers-reduced-motion: reduce` by collapsing transitions to `0.01ms` and resetting `scroll-behavior` to `auto`."
+    ],
+    "donts": [
+      "**Don't** add `box-shadow`, glow halos, gradients, or frosted-glass blurs to frames, buttons, or terminal panes.",
+      "**Don't** introduce external icon font libraries or decorative emoji in place of Managify's real TUI symbols (`[x]`, `[ ]`, `✓ 0`, `✗`, `→`, and `11px` CSS status dots).",
+      "**Don't** wrap light-background sections (keybindings, security list, files table) in dark cards or rounded containers.",
+      "**Don't** let `Barlow Condensed` drift into multi-sentence body prose or drop below `700` weight on headings and buttons.",
+      "**Don't** fabricate server counts, stars, benchmarks, or install methods outside verified `go install` commands."
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Managify — One TUI for the Linux Servers You Actually Know</title>
+  <meta name="description" content="A lightweight, cross-platform Go terminal UI for looking after a handful of Linux servers over SSH. Live load, RAM, and disk at a glance, multi-server runs, SFTP transfers, OS keychain auth, and jump hosts.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-wordmark" id="brand-wordmark">MANAGIFY</a>
+      <nav class="top-nav" id="top-nav" aria-label="Primary">
+        <a href="#install">Install</a>
+        <a href="#keys">Keys</a>
+        <a href="#security">Security</a>
+        <a href="https://github.com/erfuun/managify" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section" aria-labelledby="hero-headline">
+      <h1 class="hero-headline" id="hero-headline">
+        ONE TUI FOR THE SERVERS<br>YOU ACTUALLY KNOW
+      </h1>
+      <p class="hero-subcopy" id="hero-subcopy">
+        Live load, RAM, and disk at a glance. Run commands side by side, open a shell with <code>enter</code>, or jump through a bastion—no agents on your servers.
+      </p>
+
+      <div class="action-strip">
+        <div class="install-command" id="install-command" aria-label="Go install command">
+          <code id="hero-install-code">go install github.com/erfuun/managify/cmd/managify@latest</code>
+        </div>
+        <button type="button" class="copy-install-btn" id="copy-install-btn" data-copy-target="hero-install-code">
+          COPY INSTALL
+        </button>
+        <a class="view-source-btn" id="view-source-btn" href="https://github.com/erfuun/managify" target="_blank" rel="noopener noreferrer">
+          VIEW SOURCE
+        </a>
+      </div>
+      <span id="copy-status-live" class="sr-only" aria-live="polite"></span>
+
+      <section class="departure-board" id="departure-board" aria-label="Interactive server departure board sample">
+        <ul class="board-rows" role="listbox" aria-multiselectable="true" aria-label="Sample server list">
+          <li class="board-row is-selected is-focused" id="board-row-web" data-server="web-01" role="option" aria-selected="true" aria-checked="true" tabindex="0">
+            <span class="board-cell cell-name"><span class="check-box">[x]</span> web-01</span>
+            <span class="board-cell cell-addr">root@203.0.113.14</span>
+            <span class="board-cell cell-status-up"><span class="status-dot-up" aria-hidden="true"></span>up</span>
+            <span class="board-cell cell-metric">load 0.4</span>
+            <span class="board-cell cell-metric">RAM 38%</span>
+            <span class="board-cell cell-metric">disk 42%</span>
+          </li>
+          <li class="board-row is-selected" id="board-row-db" data-server="db-01" role="option" aria-selected="true" aria-checked="true" tabindex="0">
+            <span class="board-cell cell-name"><span class="check-box">[x]</span> db-01</span>
+            <span class="board-cell cell-addr">ops@10.0.0.12&nbsp;<span class="via-tag">via web-01</span></span>
+            <span class="board-cell cell-status-up"><span class="status-dot-up" aria-hidden="true"></span>up</span>
+            <span class="board-cell cell-metric">load 1.2</span>
+            <span class="board-cell cell-metric">RAM 61%</span>
+            <span class="board-cell cell-metric">disk 55%</span>
+          </li>
+          <li class="board-row" id="board-row-worker" data-server="worker-01" role="option" aria-selected="false" aria-checked="false" tabindex="0">
+            <span class="board-cell cell-name"><span class="check-box">[ ]</span> worker-01</span>
+            <span class="board-cell cell-addr">deploy@198.51.100.8</span>
+            <span class="board-cell cell-status-up"><span class="status-dot-up" aria-hidden="true"></span>up</span>
+            <span class="board-cell cell-metric">load 0.8</span>
+            <span class="board-cell cell-metric">RAM 44%</span>
+            <span class="board-cell cell-metric">disk 31%</span>
+          </li>
+          <li class="board-row board-row-down" id="board-row-backup" data-server="backup-eu" role="option" aria-selected="false" aria-checked="false" tabindex="0">
+            <span class="board-cell cell-name"><span class="check-box">[ ]</span> backup-eu</span>
+            <span class="board-cell cell-addr">backup@192.0.2.44</span>
+            <span class="board-cell cell-status-down"><span class="status-dot-down" aria-hidden="true"></span>down (auth needed)</span>
+          </li>
+        </ul>
+        <div class="board-footer" id="board-footer">
+          <div class="board-keys-line">
+            <span>space select</span>
+            <span class="board-sep" aria-hidden="true">·</span>
+            <span>enter shell</span>
+            <span class="board-sep" aria-hidden="true">·</span>
+            <button type="button" class="board-key-action" data-mode="run" aria-pressed="true">r run</button>
+            <span class="board-sep" aria-hidden="true">·</span>
+            <button type="button" class="board-key-action" data-mode="upload" aria-pressed="false">u upload</button>
+            <span class="board-sep" aria-hidden="true">·</span>
+            <button type="button" class="board-key-action" data-mode="download" aria-pressed="false">g download</button>
+            <span class="board-sep" aria-hidden="true">·</span>
+            <button type="button" class="board-key-action" data-mode="snippets" aria-pressed="false">s snippets</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="workflow-section" id="workflow" aria-label="Side-by-side multi-server panes">
+      <div class="run-panes-frame" id="run-panes-peek">
+        <div class="run-panes-grid" id="run-panes-grid">
+          <article class="run-pane">
+            <div class="run-pane-head">
+              <strong class="pane-server-ok" id="run-pane-left-title">web-01 ✓ 0</strong>
+              <span class="pane-cmd-label">Run: systemctl is-active ssh &amp;&amp; df -h /  (sudo)</span>
+            </div>
+            <pre class="run-pane-body">active
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        40G   17G   22G  42% /
+<span class="log-note"># exit 0 · saved to ~/Managify/outputs/web-01/</span></pre>
+          </article>
+          <article class="run-pane">
+            <div class="run-pane-head">
+              <strong class="pane-server-ok" id="run-pane-right-title">db-01 ✓ 0</strong>
+              <span class="pane-cmd-label">Run: systemctl is-active ssh &amp;&amp; df -h /  (sudo)</span>
+            </div>
+            <pre class="run-pane-body"><span class="log-note"># jumped via web-01 (pooled connection)</span>
+active
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        80G   44G   36G  55% /
+<span class="log-note"># exit 0 · saved to ~/Managify/outputs/db-01/</span></pre>
+          </article>
+        </div>
+
+        <div class="run-controls-bar">
+          <div class="mode-tabs" role="tablist" aria-label="TUI action modes">
+            <button type="button" class="mode-tab" role="tab" data-mode="run" aria-selected="true">r Run command</button>
+            <button type="button" class="mode-tab" role="tab" data-mode="upload" aria-selected="false">u Upload + post-cmd</button>
+            <button type="button" class="mode-tab" role="tab" data-mode="download" aria-selected="false">g Download file</button>
+            <button type="button" class="mode-tab" role="tab" data-mode="snippets" aria-selected="false">s Snippets</button>
+          </div>
+          <button type="button" class="sudo-toggle" id="sudo-toggle-btn" aria-pressed="true">ctrl+o sudo: ON</button>
+        </div>
+
+        <div class="run-log-hint">
+          <span id="board-target-note">Sample hosts (synthetic): 2 selected · stacked panes. Up to 3 targets stack; 4+ switch to tabs.</span>
+          <span>ctrl+s save finished run as snippet</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="keys" aria-labelledby="keys-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="keys-heading">Keybindings</h2>
+        <p class="section-summary">Actions target every checked server—or the cursor row when nothing is checked. Edit and delete act only on the cursor row.</p>
+      </div>
+
+      <div class="timetable-grid">
+        <div>
+          <h3 class="timetable-col-title">Server List</h3>
+          <table class="key-table">
+            <tbody>
+              <tr>
+                <th><span class="key-cap">↑ / k</span> <span class="key-cap">↓ / j</span></th>
+                <td>Move cursor</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">space</span></th>
+                <td>Select or unselect a server</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">enter</span></th>
+                <td>Open an interactive shell on the cursor row</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">r</span></th>
+                <td>Run a command on selected targets</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">u</span></th>
+                <td>Upload a file via SFTP, optionally then run a command</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">g</span></th>
+                <td>Download a file to <code>~/Managify/downloads/&lt;server&gt;/</code></td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">s</span></th>
+                <td>Open saved command snippets</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">a</span> / <span class="key-cap">e</span> / <span class="key-cap">d</span></th>
+                <td>Add, edit, or delete a server</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">R</span></th>
+                <td>Refresh live status and prompt again for locked servers</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">?</span> / <span class="key-cap">q</span></th>
+                <td>Toggle help / quit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h3 class="timetable-col-title">Run View, Snippets &amp; Forms</h3>
+          <table class="key-table">
+            <tbody>
+              <tr>
+                <th><span class="key-cap">ctrl+o</span></th>
+                <td>Toggle sudo in command input or upload flow</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">tab</span> / <span class="key-cap">shift+tab</span></th>
+                <td>Switch between server panes or form fields</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">pgup</span> / <span class="key-cap">pgdn</span></th>
+                <td>Scroll the focused output pane</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">ctrl+s</span></th>
+                <td>Save a finished run as a reusable snippet, or save snippet form</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">ctrl+c</span></th>
+                <td>Cancel an active run (best-effort without a PTY)</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">enter</span> / <span class="key-cap">n</span> / <span class="key-cap">e</span> / <span class="key-cap">d</span></th>
+                <td>Run, create, edit, or delete inside snippets</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">enter</span> / <span class="key-cap">←</span></th>
+                <td>Open folder or pick file / go up in upload picker</td>
+              </tr>
+              <tr>
+                <th><span class="key-cap">esc</span></th>
+                <td>Go back from any screen</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="security" aria-labelledby="security-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="security-heading">Jump Hosts, Auth &amp; Local Files</h2>
+        <p class="section-summary">Runs on Windows, Linux, and macOS. Remote servers only need SSH and <code>sh</code>—nothing gets installed on your boxes.</p>
+      </div>
+
+      <div class="security-split">
+        <div class="jump-panel">
+          <h3 class="jump-panel-title">One-Hop Jump Hosts (ssh -J)</h3>
+          <p>Reach a private database or internal host through a server you already manage. Managify logs in to the jump host once using its saved auth and shares that pooled connection with its own runs.</p>
+          <div class="jump-route-strip" aria-label="Jump host connection path">
+            <span class="route-node">managify (local)</span>
+            <span class="route-arrow" aria-hidden="true">→</span>
+            <span class="route-node route-node-accent">web-01 (bastion)</span>
+            <span class="route-arrow" aria-hidden="true">→</span>
+            <span class="route-node">ops@10.0.0.12 via web-01</span>
+          </div>
+          <ul class="jump-rules">
+            <li>One hop max: a jump server cannot jump through another server.</li>
+            <li>The bastion's <code>sshd</code> must allow <code>AllowTcpForwarding yes</code> (the OpenSSH default).</li>
+            <li>Jump hosts in use cannot be deleted until dependent servers stop referencing them.</li>
+          </ul>
+        </div>
+
+        <ul class="security-list">
+          <li>
+            <strong>OS Keychain &amp; SSH Agent</strong>
+            <span>Key servers check the SSH agent first (including OpenSSH Authentication Agent on Windows), then key files. Passwords live in Windows Credential Manager, macOS Keychain, or Linux Secret Service—never in YAML or logs.</span>
+          </li>
+          <li>
+            <strong>Known Hosts Verification</strong>
+            <span>Shares <code>~/.ssh/known_hosts</code> with OpenSSH. New server fingerprints are shown and saved only when confirmed; a changed host key blocks the connection.</span>
+          </li>
+          <li>
+            <strong>Sudo Without Retyping</strong>
+            <span>Password servers reuse the login password for sudo. Key servers support <code>none</code> (passwordless), <code>saved</code> (keychain), or <code>ask</code> (once per session). Passwords go strictly to sudo's stdin.</span>
+          </li>
+          <li>
+            <strong>Restrictive Permissions &amp; Safe Configs</strong>
+            <span>Logs, downloads, and YAML configs are written <code>0600</code> (folders <code>0700</code>) on Linux and macOS. Unparseable config files are reported with file and line and never overwritten.</span>
+          </li>
+        </ul>
+      </div>
+
+      <table class="files-table" aria-label="Local file paths used by Managify">
+        <tbody>
+          <tr>
+            <th>Inventory &amp; Snippets</th>
+            <td><code>servers.yaml</code> and <code>snippets.yaml</code> in <code>~/.config/managify</code> (Linux), <code>%AppData%\managify</code> (Windows), or <code>~/Library/Application Support/managify</code> (macOS).</td>
+          </tr>
+          <tr>
+            <th>Run Output Logs</th>
+            <td>Saved per server per run in <code>~/Managify/outputs/&lt;server&gt;/</code>.</td>
+          </tr>
+          <tr>
+            <th>Downloads</th>
+            <td>Saved per server in <code>~/Managify/downloads/&lt;server&gt;/</code>. Upload remote paths remember the last folder (default <code>/tmp/</code>).</td>
+          </tr>
+          <tr>
+            <th>Host Keys</th>
+            <td><code>~/.ssh/known_hosts</code>, shared directly with OpenSSH.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="install-close" id="install" aria-labelledby="install-heading">
+      <div class="install-close-grid">
+        <div>
+          <h2 id="install-heading">Install With Go 1.27+</h2>
+          <p>Install from anywhere with Go, or build and run the full test suite locally against Managify's in-process SSH and SFTP test server—no Docker or real hosts required.</p>
+          <a class="view-source-btn install-close-btn" href="https://github.com/erfuun/managify" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY</a>
+        </div>
+
+        <div class="install-snippets">
+          <div class="snippet-box">
+            <code id="snippet-latest">go install github.com/erfuun/managify/cmd/managify@latest</code>
+            <button type="button" class="snippet-copy" data-copy-target="snippet-latest">COPY</button>
+          </div>
+          <div class="snippet-box">
+            <code id="snippet-local">go install ./cmd/managify &amp;&amp; managify</code>
+            <button type="button" class="snippet-copy" data-copy-target="snippet-local">COPY</button>
+          </div>
+          <div class="snippet-box">
+            <code id="snippet-test">go vet ./... &amp;&amp; go test ./...</code>
+            <button type="button" class="snippet-copy" data-copy-target="snippet-test">COPY</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span>Managify — Go terminal UI for your Linux servers.</span>
+        <span>
+          <a href="https://github.com/erfuun/managify" target="_blank" rel="noopener noreferrer">github.com/erfuun/managify</a>
+          ·
+          <a href="https://github.com/erfuun/managify/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
+          ·
+          <a href="https://github.com/erfuun/managify/blob/main/docs/manual-test.md" target="_blank" rel="noopener noreferrer">Manual test checklist</a>
+        </span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
