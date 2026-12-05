@@ -57,6 +57,30 @@ Elsewhere:
 
 In an upload's remote path, a path ending in `/` means "into that folder", and `~` is your home directory. The path starts filled with the folder you last uploaded to on that server, or `/tmp/` the first time.
 
+## Without the UI
+
+Managify also runs one command and exits, for scripts and for tools (an AI agent, cron, CI) that work on your servers for you. It uses the same saved servers, keychain passwords, host keys and output logs as the UI.
+
+```
+managify list
+managify run Spain uptime
+managify run web-1,web-2 'df -h /'
+managify run -sudo Spain systemctl restart nginx
+managify run Spain < maintenance.sh
+```
+
+- With no command, `run` reads a script from stdin.
+- With several servers the command runs on all of them at once, and each output line starts with the server's name.
+- With one server, Managify exits with the remote command's exit code. With several, it exits 0 only if every run succeeded. 2 means bad arguments or an unknown server, 255 that a server couldn't be reached or the command couldn't start.
+- `-timeout 2h` changes the default 30-minute limit.
+
+`run` never prompts. If it needs something it doesn't have, it stops and says what to do:
+
+- **Login password not saved:** save it in the UI, or switch the server to a key.
+- **Key passphrase:** load the key into ssh-agent first.
+- **Sudo password not saved:** set "Sudo password" to `saved`.
+- **New host key:** connect once from the UI to check and accept it.
+
 ## Files
 
 | What | Where |
